@@ -7,7 +7,7 @@ export default function Navbar() {
 
   return (
     <nav className="border-b bg-white border-gray-200">
-      <div className="px-4 mx-auto container flex h-16 items-center justify-between">
+      <div className="px-4 mx-auto container flex h-16 items-center justify-between ">
         <Link href="/" className="flex items-center gap-2 font-semibold text-xl text-primary">
           <Briefcase/>
           Job Tracker

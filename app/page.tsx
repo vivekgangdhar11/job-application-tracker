@@ -1,10 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-
-
+import ImageTabs from './../components/image-tabs';
 
 export default function Home() {
+ 
   return (
     <div className="flex min-h-screen flex-col bg-white">
       <main className="flex-1">
@@ -27,7 +27,7 @@ export default function Home() {
           </div>
 
         </section>
-
+        <ImageTabs/>
       </main>
     </div>
   );
